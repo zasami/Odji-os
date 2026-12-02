@@ -4,6 +4,8 @@
 
 **Optimised. Designed. Just. Innovative.**
 
+<p align="center"><img src="screenshots/odji-demo.gif" alt="Odji OS demo: desktop, start menu, app grid, Floux, Settings, Apertura" width="100%"></p>
+
 Odji OS is a new operating system for PCs, written **from scratch in Rust** by one developer, with AI coding agents
 as helpers. Bootloader, microkernel, drivers, file systems, network stack, desktop, web browser and applications:
 every line that runs is written for the project. No Linux kernel, no BusyBox, no third-party libraries.
