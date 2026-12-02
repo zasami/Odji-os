@@ -138,4 +138,7 @@ See **[ARCHITECTURE.md](ARCHITECTURE.md)** for how the system is built.
 
 ## Follow the project
 
-Progress videos and demos on YouTube: **Odji OS**.
+<p align="center">
+  <a href="https://www.youtube.com/@OdjiOS"><img alt="Odji OS on YouTube" src="https://img.shields.io/badge/YouTube-Odji%20OS-FF0000?logo=youtube&logoColor=white"></a>
+  <a href="https://github.com/zasami/Odji-os"><img alt="Odji OS on GitHub" src="https://img.shields.io/badge/GitHub-Odji--os-181717?logo=github&logoColor=white"></a>
+</p>
