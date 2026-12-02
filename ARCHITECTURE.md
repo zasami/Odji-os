@@ -26,6 +26,48 @@ planned later.
  └──────────────────────────────────────────────────────────────────────┘
 ```
 
+
+### The same picture as a diagram
+
+```mermaid
+flowchart TB
+  subgraph Apps["Applications (one address space each)"]
+    A1[Floux] --- A2[Apertura] --- A3[Settings] --- A4[Assistant] --- A5[Mind Games]
+    H[Hosts for Linux / Windows / macOS / Android programs]
+  end
+  subgraph Desk["Desktop"]
+    L[Loom: bar, windows, widgets, lock screen]
+  end
+  subgraph Sys["System services (user space)"]
+    S1[windows] --- S2[files] --- S3[filesystems] --- S4[network] --- S5[sound]
+    S6[session] --- S7[settings] --- S8[shell] --- S9[diskguard / disks] --- S10[manager]
+  end
+  subgraph Drv["Driver services (user space, one device kind each)"]
+    D1[nvme] --- D2[xhci USB] --- D3[hda sound] --- D4[rtw89 Wi-Fi] --- D5[bluetooth] --- D6[intel-gpu]
+  end
+  subgraph K["Microkernel"]
+    K1[memory] --- K2[tasks & cores] --- K3[interrupts] --- K4[channels] --- K5[checked calls] --- K6[IOMMU]
+  end
+  Apps --> Desk --> Sys --> Drv --> K
+  Apps -. channels .-> Sys
+```
+
+### A driver that crashes
+
+```mermaid
+sequenceDiagram
+  participant D as Wi-Fi service (rtw89)
+  participant K as Microkernel
+  participant M as manager service
+  participant U as Desktop
+  D->>K: fault (bad memory access)
+  K->>K: stop only that service, take back its memory, interrupts and DMA
+  K->>M: "rtw89 stopped"
+  M->>K: start it again (after 5 failures in a minute: rest 1 minute)
+  K->>D: fresh copy, same device rights only
+  D-->>U: Wi-Fi back; the desktop never stopped
+```
+
 ## 1. Boot
 
 Our own UEFI bootloader reads the kernel and the start-up programs from the boot partition, collects the firmware's
@@ -92,6 +134,34 @@ snapping and animations, Alt+Tab, the lock screen. Three styles: **Frost** (glas
 - `fetch` and `XMLHttpRequest` with full CORS (preflights) decided by the browser, never by the page.
 - Tracker and ad blocking (EasyList plus our own lists), third-party cookies refused, HSTS, private windows.
 
+
+### How a page is loaded and protected
+
+```mermaid
+flowchart LR
+  U[You type an address] --> B[Apertura browser process]
+  B --> G{Guard}
+  G -->|HTTPS only? HSTS?| N[network service<br/>TLS 1.3, certificates checked]
+  G -->|EasyList + our lists:<br/>ad or tracker| X[Blocked before it is sent<br/>counted on the shield]
+  N --> P[HTML / CSS parser<br/>and layout]
+  P --> S[Site program<br/>one per site, confined by the kernel]
+  S -->|scripts run here<br/>no network, no files| S
+  S -->|fetch / XHR request| B
+  B -->|CORS, cookies, filter lists| G
+  P --> D[Display list] --> W[Window on the desktop]
+```
+
+- **Ad and tracker blocking happens before a request exists**: every address a page asks for (pictures, scripts,
+  styles, `fetch`) goes through the filter lists first; a blocked request never reaches the network, and the shield
+  shows the true count.
+- **Third-party cookies are refused**, cookies of a private window live only in memory, and a site may ask
+  to forget everything it stored.
+- **Site isolation**: a site's scripts cannot read another site's pages, cookies or storage; if a site program
+  freezes or crashes, only its tabs show "This page stopped".
+- **JavaScript pipeline**: source → lexer → parser with early errors → scope resolution → lazy compilation to
+  register bytecode → static verifier → virtual machine with a garbage collector and per-run limits (time, memory,
+  stack).
+
 ## 7. Running other systems' programs
 
 Programs of other systems run in **host processes**, each in its own address space: Linux ELF programs (static and
@@ -104,6 +174,24 @@ The assistant is a user program, local (our own inference engine for GGUF models
 user's own API key. It acts only through a fixed list of real system actions; settings changes need a click on
 Allow, and risky actions (deleting, writing, installing) show a red Yes/No window drawn by the system, never by the
 AI. Applications declare their functions, so the assistant drives them by name.
+
+
+```mermaid
+sequenceDiagram
+  participant You
+  participant A as Assistant program
+  participant S as session service (decides)
+  participant K as Kernel (Permission window)
+  participant P as Application or service
+  You->>A: "Put the Calculator on the left and switch to dark mode"
+  A->>S: call desktop.open_app {app: Calculator, place: left}
+  S->>P: allowed (shows things only)
+  A->>S: call settings.set_theme {value: dark}
+  S->>K: needs Allow
+  K->>You: Permission window, drawn by the system
+  You->>K: Allow
+  K->>P: change applied
+```
 
 ## 9. Security rules kept throughout
 

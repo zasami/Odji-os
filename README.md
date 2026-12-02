@@ -34,6 +34,56 @@ Android and Linux, around the violet dot of the Rust microkernel.
 
 All screenshots are taken in a virtual machine (QEMU), at 1920x1080. More in [screenshots/](screenshots/).
 
+## The vision
+
+Odji OS is designed for **modern computers** (64-bit x86 PCs with UEFI, NVMe disks, USB-C, Wi-Fi 6, Intel graphics,
+touch screens, several cores) and built around four promises:
+
+1. **No telemetry.** Odji sends nothing about you, ever. There is no account to create, no usage statistics, no
+   "improvement program", no advertising ID. The system only connects when you ask for something (a web page, a
+   download, the weather for a city you chose, your own online assistant key) and to keep the clock on time.
+2. **One system that does everything.** Files, browser, mail, chat, office suite, pictures, music, video, games,
+   budget, invoices, archives, backups: the everyday programs come with the system, made to work together, in one
+   look, in your language.
+3. **No more subscriptions.** The programs that come with Odji are part of the system. No monthly fee to open your
+   own documents, no account to unlock a feature, no cloud that holds your files hostage. Your files stay on your PC,
+   in open formats.
+4. **An AI agent that can run the whole system for you, safely.** Ask in plain words; the assistant acts through
+   the system's real functions, never by faking clicks, and anything that changes your PC asks you first in a window
+   drawn by the system itself.
+
+### What the assistant can do (examples)
+
+| You type | What happens |
+|---|---|
+| *"Show me my hardware"* | A read-only report, shown at once as a table (processor, memory, disks, devices, drivers) |
+| *"Put the Clock top right and the Calculator on the left"* | The desktop opens both and places them (Loom's own window actions) |
+| *"Switch to dark mode and set the volume to 30"* | An **Allow** window shows both changes; nothing happens until you click |
+| *"Why is my Wi-Fi slow?"* | It reads the network and driver status and explains; repairs are proposed, never forced |
+| *"Summarise this page"* (in Apertura) | The page's text goes to the assistant in its own side panel; no action can ever be started from a web page |
+| *"Delete the old downloads"* | Shown in **red** with the exact files; a clear Yes/No from you, otherwise nothing runs |
+
+Every application declares what it can do (for example `notes.create_note`, `files.search`, `apertura.open_page`,
+`purse.balance`), and the system checks every call. The assistant can run **locally** (our own inference engine,
+nothing leaves the PC) or **online** with your own key for a provider of your choice.
+
+### A terminal that speaks your language
+
+Coming from Windows, Linux or a Mac? Type the commands you know. The terminal recognises cmd, PowerShell, bash and
+zsh commands and translates them into Odji's own, showing what it understood:
+
+| You type | Understood as | Odji runs |
+|---|---|---|
+| `dir /home` | Windows (cmd) | `ls /home` |
+| `Get-ChildItem /home/Documents` | PowerShell | `ls /home/Documents` |
+| `ipconfig` | Windows (cmd) | `net` |
+| `ls -la /home` | Linux | `ls /home` |
+| `free -h` | Linux | `mem` |
+| `sw_vers`, `uname -a` | Mac / Linux | `info` |
+| `win dir /s`, `linux ls -la`, `mac open -a Notes` | forced language for one line | |
+
+![Terminal](screenshots/terminal-languages.png)
+
 ## What makes it different
 
 - **A real microkernel.** The kernel keeps only memory, tasks and cores, interrupts, address spaces, messages
