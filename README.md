@@ -16,16 +16,23 @@ Android and Linux, around the violet dot of the Rust microkernel.
 
 ## Screenshots
 
+![The desktop](screenshots/desktop.png)
+**The desktop**: free widgets (calendar, clock, system), the bar with the command center, the O-waves background.
+
 | | |
 |---|---|
-| ![Files (Floux)](screenshots/files-home.png) | ![Assistant](screenshots/assistant-hardware.png) |
-| **Floux**, the file manager: quick access, tags, recent files, details panel | **The assistant** answering with formatted tables |
+| ![App grid](screenshots/app-grid.png) | ![Start menu](screenshots/start-menu.png) |
+| **App grid**, with folders, pages and "At a glance" widgets | **Start menu**, two columns with categories |
+| ![Floux](screenshots/files-floux.png) | ![Settings](screenshots/settings.png) |
+| **Floux**, the file manager | **Settings** |
+| ![Wi-Fi](screenshots/wifi-panel.png) | ![Xcells](screenshots/xcells.png) |
+| **Wi-Fi panel** (simulated networks in a virtual machine) | **Xcells**, the spreadsheet (interface designed, features coming) |
+| ![Assistant](screenshots/assistant-hardware.png) | ![Apertura](screenshots/apertura-assistant.png) |
+| **The assistant** answering with formatted tables | **Apertura**, the web browser, with its assistant panel |
 | ![Mahjong](screenshots/mind-games-mahjong.png) | ![Chess](screenshots/mind-games-chess.png) |
 | **Mind Games**: mahjong solitaire | **Mind Games**: chess against the computer |
-| ![Apertura](screenshots/apertura-assistant.png) | ![Solitaire](screenshots/mind-games-solitaire.png) |
-| **Apertura**, the web browser, with its assistant panel | **Mind Games**: solitaire |
 
-More: [screenshots/](screenshots/).
+All screenshots are taken in a virtual machine (QEMU), at 1920x1080. More in [screenshots/](screenshots/).
 
 ## What makes it different
 
