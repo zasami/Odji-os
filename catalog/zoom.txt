@@ -1,0 +1,13 @@
+catalog 1
+kind program
+id zoom
+name Zoom Workplace
+publisher Zoom Communications
+about Video meetings, chat and calls
+about.fr Réunions vidéo, messagerie et appels
+licence Proprietary (Zoom terms of service)
+home https://zoom.us
+category internet
+proprietary yes
+get windows 7.2.5.51704 installer 221017600 8e81e0d7dc401880c4cdfd14db8bed51308608b7aa67fa1e2ca31ccaa71cad93 https://cdn.zoom.us/prod/7.2.5.51704/x64/ZoomInstallerFull.msi
+signed ed25519 e50423bc6a81d09da7711cfdb8698a89a70b1ee0540b2dc2b0ecbc1497f0846c0ce9b3f64a64259494250071683c391f343aa3cdc152d1c7c7ef40b2fd7e8f02

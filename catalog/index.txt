@@ -1,0 +1,6 @@
+catalog 1
+kind index
+program	7zip	26.06	windows	7-Zip	File archiver with a high compression ratio (7z, ZIP, RAR, TAR and more)	tools	no	Archiveur de fichiers à fort taux de compression (7z, ZIP, RAR, TAR et plus)
+program	vlc	3.0.24	windows	VLC media player	Plays most video and audio files, discs and streams	media	no	Lit la plupart des fichiers vidéo et audio, des disques et des flux
+program	zoom	7.2.5.51704	windows	Zoom Workplace	Video meetings, chat and calls	internet	yes	Réunions vidéo, messagerie et appels
+signed ed25519 2ac9ddf5ca666865d2638fe4eedd79695369ed0787c56f3da5a1f3e0ed457b60388ff7de725b5325bb2881ecc2393e7058210b0aab1c5c1a4204dec86c67ef0c

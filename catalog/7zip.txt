@@ -1,0 +1,14 @@
+catalog 1
+kind program
+id 7zip
+name 7-Zip
+publisher Igor Pavlov
+about File archiver with a high compression ratio (7z, ZIP, RAR, TAR and more)
+about.fr Archiveur de fichiers à fort taux de compression (7z, ZIP, RAR, TAR et plus)
+licence GNU LGPL 2.1 (unRAR restriction, BSD 3-clause parts)
+home https://www.7-zip.org
+category tools
+proprietary no
+icon 1417 f8ac2201f43c4989eb95b2184eee17a705a3107e43852859d5ce01e239d16ada https://www.7-zip.org/7ziplogo.png
+get windows 26.06 installer 2003456 6dc822569e777d9a3ecd5ffcbc22b55600af87e6c5d9810a64e8566cf5a4af9f https://www.7-zip.org/a/7z2606-x64.msi
+signed ed25519 bb523c651e224c300bcc31ea7c53601874c000393df0f33b9ec0f06747119128de361d2010aa4241803f175ddff5139a15b2b3e224d82356fc97a0c3dcab3200

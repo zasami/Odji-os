@@ -1,0 +1,13 @@
+catalog 1
+kind program
+id vlc
+name VLC media player
+publisher VideoLAN
+about Plays most video and audio files, discs and streams
+about.fr Lit la plupart des fichiers vidéo et audio, des disques et des flux
+licence GNU GPL 2.0 or later
+home https://www.videolan.org/vlc/
+category media
+proprietary no
+get windows 3.0.24 archive 82765861 fcf30850371ad10c9373cc4f0f4501e7dee49e3e9ae9f20c72fb2661a1ca6323 https://download.videolan.org/pub/videolan/vlc/3.0.24/win64/vlc-3.0.24-win64.zip
+signed ed25519 3907cc48818df91fdd4f60f8c1317d161b3bcf627d2ed441a5133a26ccd15c66b4cbf13516afed22b236b8ba16029c10e874c5c6a3e2f971c2e4c2571727250d
