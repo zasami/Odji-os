@@ -65,7 +65,7 @@ sequenceDiagram
   K->>M: "rtw89 stopped"
   M->>K: start it again (after 5 failures in a minute: rest 1 minute)
   K->>D: fresh copy, same device rights only
-  D-->>U: Wi-Fi back; the desktop never stopped
+  D-->>U: Wi-Fi back, the desktop never stopped
 ```
 
 ## 1. Boot
