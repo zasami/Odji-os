@@ -1,0 +1,31 @@
+**Odji OS v1.295.0**: a test build of an operating system written from scratch in Rust.
+
+**Download:** `odji-v1.295.0.7z` (41 MB, holds the ISO) or `odji-v1.295.0.iso` (300 MB). The SHA-256 sums are in `SHA256SUMS.txt`.
+
+**Start it:** UEFI x86-64 only.
+- In QEMU, use OVMF.
+- On a PC, write the ISO to a USB stick and boot from it.
+
+**What is new:**
+- Words, Xcells, Slides, Mails
+- Vectra (vector drawing)
+- "Encrypt my files" (Settings › Accounts)
+
+**Be careful:** this is test software. It has been tried in virtual machines only, never on a real computer. Do not use it on a disk holding files you need.
+
+---
+
+**Odji OS v1.295.0** : une version de test d'un système d'exploitation écrit de zéro en Rust.
+
+**Télécharger :** `odji-v1.295.0.7z` (41 Mo, contient l'ISO) ou `odji-v1.295.0.iso` (300 Mo). Les sommes SHA-256 sont dans `SHA256SUMS.txt`.
+
+**Le démarrer :** UEFI x86-64 seulement.
+- Dans QEMU, avec OVMF.
+- Sur un PC, écrire l'ISO sur une clé USB et démarrer dessus.
+
+**Nouveau :**
+- Words, Xcells, Slides, Mails
+- Vectra (dessin vectoriel)
+- « Encrypt my files » (Réglages › Comptes)
+
+**Attention :** c'est un logiciel de test. Il a été essayé seulement dans des machines virtuelles, jamais sur un vrai ordinateur. Ne l'utilise pas sur un disque qui contient des fichiers importants.
