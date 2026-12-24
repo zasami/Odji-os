@@ -8,6 +8,8 @@
 - In QEMU, use OVMF.
 - On a PC, write the ISO to a USB stick and boot from it.
 
+**Full guide** (USB stick, PC settings, commands, sending a diagnostic): [GUIDE.md](https://github.com/zasami/Odji-os/blob/main/GUIDE.md)
+
 **What is new:**
 - Words, Xcells, Slides, Mails
 - Vectra (vector drawing)
@@ -26,6 +28,8 @@
 **Le démarrer :** UEFI x86-64 seulement.
 - Dans QEMU, avec OVMF.
 - Sur un PC, écrire l'ISO sur une clé USB et démarrer dessus.
+
+**Guide complet** (clé USB, réglages du PC, commandes, envoi du diagnostic) : [GUIDE.fr.md](https://github.com/zasami/Odji-os/blob/main/GUIDE.fr.md)
 
 **Nouveau :**
 - Words, Xcells, Slides, Mails
