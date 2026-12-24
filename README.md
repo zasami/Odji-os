@@ -16,6 +16,12 @@ every line that runs is written for the project. No Linux kernel, no BusyBox, no
 The four coloured arcs of the logo stand for the four families of programs Odji aims to run, Windows, macOS,
 Android and Linux, around the violet dot of the Rust microkernel.
 
+## Try it
+
+The test image, the Windows tool that makes the bootable USB stick and their SHA-256 sums are on the
+[downloads](https://github.com/zasami/Odji-os/tree/downloads) branch. How to make the stick, set up the PC, start
+Odji and send a diagnostic report: **[GUIDE.md](GUIDE.md)** (français : [GUIDE.fr.md](GUIDE.fr.md)).
+
 ## Screenshots
 
 ![The desktop](screenshots/desktop.png)
