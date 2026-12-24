@@ -11,15 +11,15 @@ Version française : [GUIDE.fr.md](GUIDE.fr.md).
 
 - A 64-bit PC with UEFI (almost every PC since 2012). Very old "BIOS only" PCs are not supported.
 - A USB stick of 1 GB or more. **Everything on it will be erased.**
-- The files on the [downloads](https://github.com/zasami/Odji-os/tree/downloads) branch: `odji-vX.7z` (the
+- The files on the [downloads](https://github.com/zasami/Odji-os/tree/downloads) ([odji-os.7z](https://github.com/zasami/Odji-os/raw/downloads/odji-os.7z), [OdjiStick.exe](https://github.com/zasami/Odji-os/raw/downloads/OdjiStick.exe)) branch: `odji-os.7z` (the
   compressed image) and, on Windows, `OdjiStick.exe`.
 
 ## 2. Make the stick
 
 ### On Windows (easiest)
 
-1. Download `OdjiStick.exe` and `odji-vX.7z` into the same folder.
-2. Unpack the `.7z` (right click › Extract all, or 7-Zip): you get `odji-vX.iso`.
+1. Download `OdjiStick.exe` and `odji-os.7z` into the same folder.
+2. Unpack the `.7z` (right click › Extract all, or 7-Zip): you get `odji-os-vX.iso`.
 3. Plug in the stick, then run `OdjiStick.exe`. Windows may say "unknown publisher": the program is not signed yet;
    click "More info › Run anyway".
 4. It finds the image by itself (or use "Choose..."). Choose the stick, then click **Write**.
@@ -30,9 +30,9 @@ Or use **Rufus** in "DD" mode.
 ### On Linux
 
 ```sh
-7z x odji-vX.7z
+7z x odji-os.7z
 lsblk                              # find the stick, e.g. /dev/sdb (NOT the PC's disk!)
-sudo dd if=odji-vX.iso of=/dev/sdX bs=4M status=progress conv=fsync
+sudo dd if=odji-os-vX.iso of=/dev/sdX bs=4M status=progress conv=fsync
 ```
 
 ### On macOS
@@ -40,7 +40,7 @@ sudo dd if=odji-vX.iso of=/dev/sdX bs=4M status=progress conv=fsync
 ```sh
 diskutil list                      # find the stick, e.g. /dev/disk4
 diskutil unmountDisk /dev/diskN
-sudo dd if=odji-vX.iso of=/dev/rdiskN bs=4m
+sudo dd if=odji-os-vX.iso of=/dev/rdiskN bs=4m
 ```
 
 ## 3. Set up the PC (once)

@@ -11,15 +11,15 @@ rapport de diagnostic. C'est grâce à ces rapports que les pilotes (Wi-Fi, son,
 
 - Un PC 64 bits avec UEFI (presque tous les PC depuis 2012). Les très vieux PC « BIOS seulement » ne sont pas pris en charge.
 - Une clé USB de 1 Go ou plus. **Tout ce qu'elle contient sera effacé.**
-- Les fichiers de la branche [downloads](https://github.com/zasami/Odji-os/tree/downloads) :
-  `odji-vX.7z` (l'image compressée) et, sous Windows, `OdjiStick.exe`.
+- Les fichiers de la branche [downloads](https://github.com/zasami/Odji-os/tree/downloads) ([odji-os.7z](https://github.com/zasami/Odji-os/raw/downloads/odji-os.7z), [OdjiStick.exe](https://github.com/zasami/Odji-os/raw/downloads/OdjiStick.exe)) :
+  `odji-os.7z` (l'image compressée) et, sous Windows, `OdjiStick.exe`.
 
 ## 2. Fabriquer la clé
 
 ### Sous Windows (le plus simple)
 
-1. Télécharge `OdjiStick.exe` et `odji-vX.7z` dans le même dossier.
-2. Décompresse le `.7z` (clic droit › Extraire tout, ou 7-Zip) : tu obtiens `odji-vX.iso`.
+1. Télécharge `OdjiStick.exe` et `odji-os.7z` dans le même dossier.
+2. Décompresse le `.7z` (clic droit › Extraire tout, ou 7-Zip) : tu obtiens `odji-os-vX.iso`.
 3. Branche la clé USB, puis lance `OdjiStick.exe`. Windows peut afficher « éditeur inconnu » : le programme n'est pas
    encore signé ; clique sur « Informations complémentaires › Exécuter quand même ».
 4. Le programme trouve l'image tout seul (sinon « Choisir... »). Choisis la clé, puis clique sur **Écrire**.
@@ -30,9 +30,9 @@ Autre possibilité : **Rufus**, en mode « DD ».
 ### Sous Linux
 
 ```sh
-7z x odji-vX.7z
+7z x odji-os.7z
 lsblk                              # repère la clé, par exemple /dev/sdb (PAS le disque du PC !)
-sudo dd if=odji-vX.iso of=/dev/sdX bs=4M status=progress conv=fsync
+sudo dd if=odji-os-vX.iso of=/dev/sdX bs=4M status=progress conv=fsync
 ```
 
 ### Sous macOS
@@ -40,7 +40,7 @@ sudo dd if=odji-vX.iso of=/dev/sdX bs=4M status=progress conv=fsync
 ```sh
 diskutil list                      # repère la clé, par exemple /dev/disk4
 diskutil unmountDisk /dev/diskN
-sudo dd if=odji-vX.iso of=/dev/rdiskN bs=4m
+sudo dd if=odji-os-vX.iso of=/dev/rdiskN bs=4m
 ```
 
 ## 3. Régler le PC (une seule fois)

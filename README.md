@@ -16,11 +16,16 @@ every line that runs is written for the project. No Linux kernel, no BusyBox, no
 The four coloured arcs of the logo stand for the four families of programs Odji aims to run, Windows, macOS,
 Android and Linux, around the violet dot of the Rust microkernel.
 
-## Try it
+## Download · Télécharger
 
-The test image, the Windows tool that makes the bootable USB stick and their SHA-256 sums are on the
-[downloads](https://github.com/zasami/Odji-os/tree/downloads) branch. How to make the stick, set up the PC, start
-Odji and send a diagnostic report: **[GUIDE.md](GUIDE.md)** (français : [GUIDE.fr.md](GUIDE.fr.md)).
+| | |
+|---|---|
+| **[⬇ Odji OS v1.296.0 (ISO, 41 MB)](https://github.com/zasami/Odji-os/raw/downloads/odji-os.7z)** | The system image, compressed with 7-Zip · L'image du système, compressée avec 7-Zip |
+| **[⬇ OdjiStick.exe (550 KB)](https://github.com/zasami/Odji-os/raw/downloads/OdjiStick.exe)** | Makes the bootable USB stick on Windows · Fabrique la clé USB de démarrage sous Windows |
+| **[⬇ Developers' SDK (0.8 MB)](https://github.com/zasami/Odji-os/raw/downloads/odji-sdk.zip)** | Write apps for Odji in Rust · Écrire des apps pour Odji en Rust |
+
+Step by step (USB stick, PC settings, commands, sending a diagnostic): **[GUIDE.md](GUIDE.md)** · en français : **[GUIDE.fr.md](GUIDE.fr.md)**.
+SHA-256 sums: [SHA256SUMS.txt](https://github.com/zasami/Odji-os/raw/downloads/SHA256SUMS.txt). Test software, tried in virtual machines only.
 
 ## Screenshots
 
