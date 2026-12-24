@@ -27,6 +27,17 @@ Android and Linux, around the violet dot of the Rust microkernel.
 Step by step (USB stick, PC settings, commands, sending a diagnostic): **[GUIDE.md](GUIDE.md)** · en français : **[GUIDE.fr.md](GUIDE.fr.md)**.
 SHA-256 sums: [SHA256SUMS.txt](https://github.com/zasami/Odji-os/raw/downloads/SHA256SUMS.txt). Test software, tried in virtual machines only.
 
+## Our philosophy · Notre philosophie
+
+Odji and its applications are **100 % Rust**, with **no dependencies**: no outside library, no DLL, no shared
+library, nothing loaded at run time. Fewer foreign lines mean a faster system and less room for flaws. Every
+application is **secure by design** (its own memory space, only the permissions the user granted) and has **AI
+built in** (the assistant uses it by name, and asks before changing anything).
+We ask developers to write their apps the same way: **[PHILOSOPHY.md](PHILOSOPHY.md)**.
+
+Odji et ses applications sont **100 % Rust**, **sans aucune dépendance** (ni bibliothèque extérieure, ni DLL), sûrs
+dès la conception et avec **l'IA intégrée**. Nous demandons la même chose aux développeurs.
+
 ## Screenshots
 
 ![The desktop](screenshots/desktop.png)
