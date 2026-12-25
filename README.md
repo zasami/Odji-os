@@ -20,7 +20,7 @@ Android and Linux, around the violet dot of the Rust microkernel.
 
 | | |
 |---|---|
-| **[⬇ Odji OS v1.303.0 (ISO, 41 MB)](https://github.com/zasami/Odji-os/raw/downloads/odji-os.7z)** | The system image, compressed with 7-Zip · L'image du système, compressée avec 7-Zip |
+| **[⬇ Odji OS v1.304.0 (ISO, 41 MB)](https://github.com/zasami/Odji-os/raw/downloads/odji-os.7z)** | The system image, compressed with 7-Zip · L'image du système, compressée avec 7-Zip |
 | **[⬇ OdjiStick.exe (550 KB)](https://github.com/zasami/Odji-os/raw/downloads/OdjiStick.exe)** | Makes the bootable USB stick on Windows · Fabrique la clé USB de démarrage sous Windows |
 | **[⬇ Developers' SDK (0.8 MB)](https://github.com/zasami/Odji-os/raw/downloads/odji-sdk.zip)** | Write apps for Odji in Rust · Écrire des apps pour Odji en Rust |
 
