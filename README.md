@@ -1,6 +1,6 @@
 # Odji OS downloads · Téléchargements
 
-Version **v1.302.0** (2026-12-24). Test software, tried in virtual machines only. · Logiciel de test, essayé seulement dans des machines virtuelles.
+Version **v1.303.0** (2026-12-24). Test software, tried in virtual machines only. · Logiciel de test, essayé seulement dans des machines virtuelles.
 
 | File · Fichier | What · Quoi | Size · Taille |
 |---|---|---|
